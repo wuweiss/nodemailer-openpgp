@@ -34,7 +34,7 @@
         "grunt-eslint": "23.0.0",
         "grunt-mocha-test": "0.13.3",
         "mocha": "8.3.2",
-        "nodemailer": "6.5.0",
+        "nodemailer": "8.0.9",
         "nodemailer-stub-transport": "1.1.0"
     }
 }
